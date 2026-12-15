@@ -1,0 +1,219 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "A conta j\u00e1 est\u00e1 configurada",
+            "no_devices_found": "N\u00e3o h\u00e1 dispositivos pareados com esta conta Nintendo, acesse o [Suporte da Nintendo]({more_info_url}) para obter mais assist\u00eancia."
+        },
+        "error": {
+            "cannot_connect": "Falha ao conectar",
+            "invalid_auth": "Autentica\u00e7\u00e3o inv\u00e1lida",
+            "unknown": "Erro inesperado"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "api_token": "Token de acesso"
+                },
+                "data_description": {
+                    "api_token": "O link copiado do site da Nintendo"
+                },
+                "description": "Para obter seu token de acesso, selecione [Login da Nintendo]({link}) para entrar na sua conta Nintendo. Em seguida, para a conta que voc\u00ea deseja vincular, clique com o bot\u00e3o direito no bot\u00e3o vermelho **Selecionar esta pessoa** e escolha **Copiar endere\u00e7o do link**."
+            },
+            "user": {
+                "data": {
+                    "api_token": "Token de acesso"
+                },
+                "data_description": {
+                    "api_token": "O link copiado do site da Nintendo"
+                },
+                "description": "Para obter seu token de acesso, selecione [Login da Nintendo]({link}) para entrar na sua conta Nintendo. Em seguida, para a conta que voc\u00ea deseja vincular, clique com o bot\u00e3o direito no bot\u00e3o vermelho **Selecionar esta pessoa** e escolha **Copiar endere\u00e7o do link**."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "today_max_screentime": {
+                "name": "Tempo m\u00e1ximo de tela hoje"
+            }
+        },
+        "select": {
+            "timer_mode": {
+                "name": "Modo de restri\u00e7\u00e3o",
+                "state": {
+                    "daily": "Igual para todos os dias",
+                    "each_day_of_the_week": "Diferente para cada dia"
+                }
+            }
+        },
+        "sensor": {
+            "last_sync": {
+                "name": "\u00daltima sincroniza\u00e7\u00e3o"
+            },
+            "player_playing_time": {
+                "name": "Tempo de tela usado por {nickname}"
+            },
+            "playing_time": {
+                "name": "Tempo de tela utilizado"
+            },
+            "time_extended": {
+                "name": "Tempo de tela estendido"
+            },
+            "time_remaining": {
+                "name": "Tempo de tela restante"
+            }
+        },
+        "switch": {
+            "suspend_software": {
+                "name": "Suspender software"
+            }
+        },
+        "time": {
+            "bedtime_alarm": {
+                "name": "Alarme da hora de dormir"
+            },
+            "bedtime_end_time": {
+                "name": "Hor\u00e1rio de t\u00e9rmino da hora de dormir"
+            }
+        }
+    },
+    "exceptions": {
+        "add_bonus_time_failed": {
+            "message": "A Nintendo n\u00e3o adicionou o tempo extra (status: {status})."
+        },
+        "auth_expired": {
+            "message": "O token de autentica\u00e7\u00e3o expirou."
+        },
+        "bedtime_alarm_out_of_range": {
+            "message": "{value} n\u00e3o aceito. O alarme da hora de dormir deve estar entre {bedtime_alarm_min} e {bedtime_alarm_max}. Para desabilitar, defina como {bedtime_alarm_disable}."
+        },
+        "bedtime_end_time_out_of_range": {
+            "message": "{value} n\u00e3o aceito. A hora de t\u00e9rmino do hor\u00e1rio de dormir deve estar entre {bedtime_end_time_min} e {bedtime_end_time_max}. Para desabilitar, defina como {bedtime_alarm_disable}."
+        },
+        "bedtime_out_of_range": {
+            "message": "O hor\u00e1rio de in\u00edcio ou de t\u00e9rmino da hora de dormir especificado est\u00e1 fora do intervalo permitido. Certifique-se de que o in\u00edcio da hora de dormir esteja entre {bedtime_alarm_min} e {bedtime_alarm_max}, ou seja {bedtime_alarm_disable}, e de que o t\u00e9rmino esteja entre {bedtime_end_time_min} e {bedtime_end_time_max}."
+        },
+        "config_entry_not_found": {
+            "message": "Entrada de configura\u00e7\u00e3o n\u00e3o encontrada."
+        },
+        "extra_playing_time_active": {
+            "message": "O tempo de jogo extra est\u00e1 ativo no momento. Aguarde at\u00e9 que ele expire antes de atualizar as restri\u00e7\u00f5es di\u00e1rias."
+        },
+        "invalid_auth": {
+            "message": "Autentica\u00e7\u00e3o inv\u00e1lida"
+        },
+        "invalid_device": {
+            "message": "O dispositivo especificado n\u00e3o \u00e9 um dispositivo Nintendo."
+        },
+        "invalid_entity": {
+            "message": "O sensor selecionado \u00e9 inv\u00e1lido. Certifique-se de selecionar um sensor do Nintendo Parental Controls."
+        },
+        "invalid_pin_length": {
+            "message": "O c\u00f3digo PIN deve ser um n\u00famero de 4 a 8 d\u00edgitos entre 0000 e 99999999."
+        },
+        "invalid_player": {
+            "message": "O sensor selecionado n\u00e3o \u00e9 uma entidade de sensor de jogador. Certifique-se de ter selecionado o sensor de tempo de tela utilizado de um jogador espec\u00edfico."
+        },
+        "no_devices_found": {
+            "message": "Nenhum dispositivo Nintendo encontrado para esta conta."
+        },
+        "requires_daily_restrictions": {
+            "message": "As restri\u00e7\u00f5es di\u00e1rias s\u00f3 podem ser configuradas quando o modo de restri\u00e7\u00e3o estiver definido como diferente para cada dia."
+        },
+        "update_required": {
+            "message": "A integra\u00e7\u00e3o de controles parentais do Nintendo Switch requer uma atualiza\u00e7\u00e3o devido a mudan\u00e7as na API da Nintendo."
+        }
+    },
+    "selector": {
+        "day_of_week": {
+            "options": {
+                "friday": "Sexta-feira",
+                "monday": "Segunda-feira",
+                "saturday": "S\u00e1bado",
+                "sunday": "Domingo",
+                "thursday": "Quinta-feira",
+                "tuesday": "Ter\u00e7a-feira",
+                "wednesday": "Quarta-feira"
+            }
+        }
+    },
+    "services": {
+        "add_bonus_time": {
+            "description": "Adiciona tempo de tela b\u00f4nus ao Nintendo Switch selecionado.",
+            "fields": {
+                "bonus_time": {
+                    "description": "A quantidade de tempo b\u00f4nus a adicionar em minutos. O m\u00e1ximo \u00e9 30 minutos, o m\u00ednimo \u00e9 5.",
+                    "name": "Tempo b\u00f4nus"
+                },
+                "device_id": {
+                    "description": "O ID do dispositivo ao qual adicionar tempo b\u00f4nus.",
+                    "name": "Dispositivo"
+                }
+            },
+            "name": "Adicionar tempo b\u00f4nus"
+        },
+        "device_usage_report": {
+            "description": "Recupera os detalhes de uso do aplicativo de hoje para um dispositivo.",
+            "fields": {
+                "device_id": {
+                    "description": "O ID do dispositivo do qual obter os detalhes de uso.",
+                    "name": "Dispositivo"
+                }
+            },
+            "name": "Obter relat\u00f3rio de uso do dispositivo"
+        },
+        "player_usage_report": {
+            "description": "Obt\u00e9m os detalhes de uso de aplicativos de hoje para um jogador espec\u00edfico.",
+            "fields": {
+                "device_id": {
+                    "description": "O ID do dispositivo do qual obter os detalhes de uso do jogador.",
+                    "name": "Dispositivo"
+                },
+                "entity_id": {
+                    "description": "A entidade do jogador da qual obter o uso.",
+                    "name": "Jogador"
+                }
+            },
+            "name": "Obter relat\u00f3rio de uso do jogador"
+        },
+        "update_daily_restrictions": {
+            "description": "Atualiza as restri\u00e7\u00f5es de um dia espec\u00edfico da semana no Nintendo Switch selecionado.",
+            "fields": {
+                "bedtime_end": {
+                    "description": "O hor\u00e1rio a partir do qual jogar \u00e9 permitido. Deve estar entre 05:00 e 09:00.",
+                    "name": "Fim da hora de dormir"
+                },
+                "bedtime_start": {
+                    "description": "O hor\u00e1rio em que as restri\u00e7\u00f5es da hora de dormir come\u00e7am. Deve estar entre 16:00 e 23:00, ou ser 00:00.",
+                    "name": "In\u00edcio da hora de dormir"
+                },
+                "day_of_week": {
+                    "description": "O dia da semana para o qual as restri\u00e7\u00f5es ser\u00e3o atualizadas.",
+                    "name": "Dia da semana"
+                },
+                "device_id": {
+                    "description": "O ID do dispositivo para o qual as restri\u00e7\u00f5es di\u00e1rias ser\u00e3o atualizadas.",
+                    "name": "Dispositivo"
+                },
+                "max_play_time": {
+                    "description": "O tempo m\u00e1ximo de jogo permitido, em minutos, para este dia (0 a 360).",
+                    "name": "Tempo m\u00e1ximo de jogo"
+                }
+            },
+            "name": "Atualizar restri\u00e7\u00f5es di\u00e1rias"
+        },
+        "update_pin_code": {
+            "description": "Atualiza o c\u00f3digo PIN do Nintendo Switch selecionado.",
+            "fields": {
+                "device_id": {
+                    "description": "O ID do dispositivo para o qual atualizar o c\u00f3digo PIN.",
+                    "name": "Dispositivo"
+                },
+                "pin": {
+                    "description": "O novo c\u00f3digo PIN. Insira um PIN de 4 a 8 d\u00edgitos entre 0000 e 99999999.",
+                    "name": "PIN"
+                }
+            },
+            "name": "Atualizar c\u00f3digo PIN"
+        }
+    }
+}

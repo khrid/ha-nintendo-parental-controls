@@ -1,0 +1,219 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Kontot \u00e4r redan konfigurerat",
+            "no_devices_found": "Det finns inga enheter kopplade till det h\u00e4r Nintendo-kontot. G\u00e5 till [Nintendo Support]({more_info_url}) f\u00f6r ytterligare hj\u00e4lp."
+        },
+        "error": {
+            "cannot_connect": "Det gick inte att ansluta",
+            "invalid_auth": "Ogiltig autentisering",
+            "unknown": "Ov\u00e4ntat fel"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "api_token": "\u00c5tkomsttoken"
+                },
+                "data_description": {
+                    "api_token": "L\u00e4nken kopierad fr\u00e5n Nintendos webbplats"
+                },
+                "description": "H\u00e4mta \u00e5tkomsttokenen genom att v\u00e4lja [Nintendo Login]({link}) och logga in p\u00e5 ditt Nintendo-konto. H\u00f6gerklicka sedan p\u00e5 den r\u00f6da knappen **V\u00e4lj den h\u00e4r personen** f\u00f6r kontot du vill l\u00e4nka och v\u00e4lj **Kopiera l\u00e4nkadress**."
+            },
+            "user": {
+                "data": {
+                    "api_token": "\u00c5tkomsttoken"
+                },
+                "data_description": {
+                    "api_token": "L\u00e4nken kopierad fr\u00e5n Nintendos webbplats"
+                },
+                "description": "H\u00e4mta \u00e5tkomsttokenen genom att v\u00e4lja [Nintendo Login]({link}) och logga in p\u00e5 ditt Nintendo-konto. H\u00f6gerklicka sedan p\u00e5 den r\u00f6da knappen **V\u00e4lj den h\u00e4r personen** f\u00f6r kontot du vill l\u00e4nka och v\u00e4lj **Kopiera l\u00e4nkadress**."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "today_max_screentime": {
+                "name": "Maximal sk\u00e4rmtid i dag"
+            }
+        },
+        "select": {
+            "timer_mode": {
+                "name": "Begr\u00e4nsningsl\u00e4ge",
+                "state": {
+                    "daily": "Samma f\u00f6r alla dagar",
+                    "each_day_of_the_week": "Olika f\u00f6r varje dag"
+                }
+            }
+        },
+        "sensor": {
+            "last_sync": {
+                "name": "Senast synkroniserad"
+            },
+            "player_playing_time": {
+                "name": "Speltid f\u00f6r {nickname}"
+            },
+            "playing_time": {
+                "name": "Sk\u00e4rmtid som anv\u00e4nts"
+            },
+            "time_extended": {
+                "name": "F\u00f6rl\u00e4ngd sk\u00e4rmtid"
+            },
+            "time_remaining": {
+                "name": "\u00c5terst\u00e5ende sk\u00e4rmtid"
+            }
+        },
+        "switch": {
+            "suspend_software": {
+                "name": "Pausa programvaran"
+            }
+        },
+        "time": {
+            "bedtime_alarm": {
+                "name": "L\u00e4ggdagslarm"
+            },
+            "bedtime_end_time": {
+                "name": "Sluttid f\u00f6r l\u00e4ggdags"
+            }
+        }
+    },
+    "exceptions": {
+        "add_bonus_time_failed": {
+            "message": "Nintendo lade inte till bonustiden (status: {status})."
+        },
+        "auth_expired": {
+            "message": "Autentiseringstoken har upph\u00f6rt att g\u00e4lla."
+        },
+        "bedtime_alarm_out_of_range": {
+            "message": "{value} godtas inte. L\u00e4ggdagslarmet m\u00e5ste vara mellan {bedtime_alarm_min} och {bedtime_alarm_max}. Ange {bedtime_alarm_disable} f\u00f6r att inaktivera larmet."
+        },
+        "bedtime_end_time_out_of_range": {
+            "message": "{value} godk\u00e4nns inte. Sluttiden f\u00f6r l\u00e4ggdags m\u00e5ste ligga mellan {bedtime_end_time_min} och {bedtime_end_time_max}. F\u00f6r att inaktivera funktionen, st\u00e4ll in den p\u00e5 {bedtime_alarm_disable}."
+        },
+        "bedtime_out_of_range": {
+            "message": "Den angivna starttiden eller sluttiden f\u00f6r l\u00e4ggdags ligger utanf\u00f6r det till\u00e5tna intervallet. Kontrollera att starttiden f\u00f6r l\u00e4ggdags ligger mellan {bedtime_alarm_min} och {bedtime_alarm_max} eller {bedtime_alarm_disable} samt att sluttiden ligger mellan {bedtime_end_time_min} och {bedtime_end_time_max}."
+        },
+        "config_entry_not_found": {
+            "message": "Konfigurationsposten hittades inte."
+        },
+        "extra_playing_time_active": {
+            "message": "Extra speltid \u00e4r f\u00f6r n\u00e4rvarande aktiv. V\u00e4nta tills den har l\u00f6pt ut innan du uppdaterar de dagliga begr\u00e4nsningarna."
+        },
+        "invalid_auth": {
+            "message": "Ogiltig autentisering"
+        },
+        "invalid_device": {
+            "message": "Den angivna enheten \u00e4r inte en Nintendo-enhet."
+        },
+        "invalid_entity": {
+            "message": "Den valda sensorn \u00e4r ogiltig. V\u00e4lj en sensor fr\u00e5n Nintendo Parental Controls."
+        },
+        "invalid_pin_length": {
+            "message": "PIN-koden m\u00e5ste vara ett 4- till 8-siffrigt nummer mellan 0000 och 99999999."
+        },
+        "invalid_player": {
+            "message": "Den valda sensorn \u00e4r inte en spelarsensor. V\u00e4lj sk\u00e4rmtidssensorn f\u00f6r en viss spelare."
+        },
+        "no_devices_found": {
+            "message": "Inga Nintendo-enheter hittades f\u00f6r det h\u00e4r kontot."
+        },
+        "requires_daily_restrictions": {
+            "message": "Dagliga begr\u00e4nsningar kan bara anges n\u00e4r begr\u00e4nsningsl\u00e4get \u00e4r inst\u00e4llt p\u00e5 olika f\u00f6r varje dag."
+        },
+        "update_required": {
+            "message": "Integrationen f\u00f6r Nintendo Switch-f\u00f6r\u00e4ldrakontroller kr\u00e4ver en uppdatering p\u00e5 grund av \u00e4ndringar i Nintendos API."
+        }
+    },
+    "selector": {
+        "day_of_week": {
+            "options": {
+                "friday": "Fredag",
+                "monday": "M\u00e5ndag",
+                "saturday": "L\u00f6rdag",
+                "sunday": "S\u00f6ndag",
+                "thursday": "Torsdag",
+                "tuesday": "Tisdag",
+                "wednesday": "Onsdag"
+            }
+        }
+    },
+    "services": {
+        "add_bonus_time": {
+            "description": "L\u00e4gg till sk\u00e4rmtid som bonus p\u00e5 den valda Nintendo Switch-enheten.",
+            "fields": {
+                "bonus_time": {
+                    "description": "Antal minuter med bonustid som ska l\u00e4ggas till. H\u00f6gst 30 minuter och minst 5 minuter.",
+                    "name": "Bonustid"
+                },
+                "device_id": {
+                    "description": "ID:t f\u00f6r enheten som ska f\u00e5 bonustid.",
+                    "name": "Enhet"
+                }
+            },
+            "name": "L\u00e4gg till bonustid"
+        },
+        "device_usage_report": {
+            "description": "H\u00e4mtar dagens information om appanv\u00e4ndning f\u00f6r en enhet.",
+            "fields": {
+                "device_id": {
+                    "description": "ID f\u00f6r enheten som anv\u00e4ndningsinformation ska h\u00e4mtas f\u00f6r.",
+                    "name": "Enhet"
+                }
+            },
+            "name": "H\u00e4mta rapport om enhetens appanv\u00e4ndning"
+        },
+        "player_usage_report": {
+            "description": "H\u00e4mtar dagens information om appanv\u00e4ndning f\u00f6r en viss spelare.",
+            "fields": {
+                "device_id": {
+                    "description": "ID:t f\u00f6r enheten som spelarens anv\u00e4ndningsinformation ska h\u00e4mtas f\u00f6r.",
+                    "name": "Enhet"
+                },
+                "entity_id": {
+                    "description": "Spelarentiteten som anv\u00e4ndningsinformationen ska h\u00e4mtas f\u00f6r.",
+                    "name": "Spelare"
+                }
+            },
+            "name": "H\u00e4mta rapport om spelarens appanv\u00e4ndning"
+        },
+        "update_daily_restrictions": {
+            "description": "Uppdaterar begr\u00e4nsningar f\u00f6r en viss veckodag p\u00e5 den valda Nintendo Switch-enheten.",
+            "fields": {
+                "bedtime_end": {
+                    "description": "Klockslaget d\u00e5 spel \u00e4r till\u00e5tet. M\u00e5ste vara mellan 05:00 och 09:00.",
+                    "name": "Sluttid f\u00f6r l\u00e4ggdags"
+                },
+                "bedtime_start": {
+                    "description": "Tiden d\u00e5 begr\u00e4nsningarna f\u00f6r l\u00e4ggdags b\u00f6rjar. M\u00e5ste vara mellan 16:00 och 23:00 eller 00:00.",
+                    "name": "Starttid f\u00f6r l\u00e4ggdags"
+                },
+                "day_of_week": {
+                    "description": "Veckodagen att uppdatera begr\u00e4nsningarna f\u00f6r.",
+                    "name": "Veckodag"
+                },
+                "device_id": {
+                    "description": "ID:t f\u00f6r enheten som de dagliga begr\u00e4nsningarna ska uppdateras f\u00f6r.",
+                    "name": "Enhet"
+                },
+                "max_play_time": {
+                    "description": "Den maximala till\u00e5tna speltiden i minuter f\u00f6r den h\u00e4r dagen (0 till 360).",
+                    "name": "Maximal speltid"
+                }
+            },
+            "name": "Uppdatera dagliga begr\u00e4nsningar"
+        },
+        "update_pin_code": {
+            "description": "Uppdaterar PIN-koden f\u00f6r den valda Nintendo Switch.",
+            "fields": {
+                "device_id": {
+                    "description": "ID:t f\u00f6r den enhet som PIN-koden ska uppdateras p\u00e5.",
+                    "name": "Enhet"
+                },
+                "pin": {
+                    "description": "Den nya PIN-koden. Ange en PIN-kod med 4 till 8 siffror mellan 0000 och 99999999.",
+                    "name": "PIN"
+                }
+            },
+            "name": "Uppdatera PIN-kod"
+        }
+    }
+}

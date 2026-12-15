@@ -1,0 +1,213 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Account is al geconfigureerd",
+            "no_devices_found": "Er zijn geen apparaten gekoppeld aan dit Nintendo-account, ga naar [Nintendo Support]({more_info_url}) voor verdere ondersteuning."
+        },
+        "error": {
+            "cannot_connect": "Kan geen verbinding maken",
+            "invalid_auth": "Ongeldige authenticatie",
+            "unknown": "Onverwachte fout"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "api_token": "Toegangstoken"
+                },
+                "data_description": {
+                    "api_token": "De link gekopieerd van de Nintendo-website"
+                },
+                "description": "Om je toegangstoken te krijgen, selecteer je [Nintendo-login]({link}) om je aan te melden bij je Nintendo-account. Klik vervolgens voor het account dat je wilt koppelen met de rechtermuisknop op de rode knop **Selecteer deze persoon** en kies **Koppeling kopi\u00ebren**."
+            },
+            "user": {
+                "data": {
+                    "api_token": "Toegangstoken"
+                },
+                "data_description": {
+                    "api_token": "De link gekopieerd van de Nintendo-website"
+                },
+                "description": "Om je toegangstoken te krijgen, selecteer je [Nintendo-login]({link}) om je aan te melden bij je Nintendo-account. Klik vervolgens voor het account dat je wilt koppelen met de rechtermuisknop op de rode knop **Selecteer deze persoon** en kies **Koppeling kopi\u00ebren**."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "today_max_screentime": {
+                "name": "Maximale schermtijd vandaag"
+            }
+        },
+        "select": {
+            "timer_mode": {
+                "name": "Beperkingsmodus",
+                "state": {
+                    "daily": "Hetzelfde voor alle dagen",
+                    "each_day_of_the_week": "Elke dag anders"
+                }
+            }
+        },
+        "sensor": {
+            "last_sync": {
+                "name": "Laatst gesynchroniseerd"
+            },
+            "player_playing_time": {
+                "name": "Gebruikte schermtijd {nickname}"
+            },
+            "playing_time": {
+                "name": "Gebruikte schermtijd"
+            },
+            "time_extended": {
+                "name": "Verlengde schermtijd"
+            },
+            "time_remaining": {
+                "name": "Resterende schermtijd"
+            }
+        },
+        "switch": {
+            "suspend_software": {
+                "name": "Software pauzeren"
+            }
+        },
+        "time": {
+            "bedtime_alarm": {
+                "name": "Alarm voor bedtijd"
+            },
+            "bedtime_end_time": {
+                "name": "Eindtijd bedtijd"
+            }
+        }
+    },
+    "exceptions": {
+        "auth_expired": {
+            "message": "Authenticatietoken is verlopen."
+        },
+        "bedtime_alarm_out_of_range": {
+            "message": "{value} niet geaccepteerd. Alarm voor bedtijd moet tussen {bedtime_alarm_min} en {bedtime_alarm_max} staan. Stel in op {bedtime_alarm_disable} om uit te schakelen."
+        },
+        "bedtime_end_time_out_of_range": {
+            "message": "{value} niet geaccepteerd. Eindtijd bedtijd moet tussen {bedtime_end_time_min} en {bedtime_end_time_max} staan. Stel in op {bedtime_alarm_disable} om uit te schakelen."
+        },
+        "bedtime_out_of_range": {
+            "message": "De opgegeven begin- of eindtijd van de bedtijd valt buiten het toegestane bereik. Zorg dat de bedtijd begint tussen {bedtime_alarm_min} en {bedtime_alarm_max}, of {bedtime_alarm_disable}, en eindigt tussen {bedtime_end_time_min} en {bedtime_end_time_max}."
+        },
+        "config_entry_not_found": {
+            "message": "Configuratie-item niet gevonden."
+        },
+        "extra_playing_time_active": {
+            "message": "Er is nu extra speeltijd actief. Wacht tot die afloopt voordat je de dagelijkse beperkingen bijwerkt."
+        },
+        "invalid_device": {
+            "message": "Het opgegeven apparaat is geen Nintendo-apparaat."
+        },
+        "invalid_entity": {
+            "message": "De geselecteerde sensor is ongeldig. Selecteer een sensor van Nintendo Parental Controls."
+        },
+        "invalid_pin_length": {
+            "message": "De pincode moet een getal van 4 tot 8 cijfers zijn tussen 0000 en 99999999."
+        },
+        "invalid_player": {
+            "message": "De geselecteerde sensor is geen speler-sensorentiteit. Controleer of je de sensor voor schermtijd hebt geselecteerd die voor een specifieke speler wordt gebruikt."
+        },
+        "no_devices_found": {
+            "message": "Geen Nintendo-apparaten gevonden voor dit account."
+        },
+        "requires_daily_restrictions": {
+            "message": "Dagelijkse beperkingen kun je alleen instellen als de beperkingsmodus op 'Elke dag anders' staat."
+        },
+        "update_required": {
+            "message": "De integratie van ouderlijk toezicht voor Nintendo Switch vereist een update vanwege wijzigingen in Nintendo's API."
+        }
+    },
+    "selector": {
+        "day_of_week": {
+            "options": {
+                "friday": "Vrijdag",
+                "monday": "Maandag",
+                "saturday": "Zaterdag",
+                "sunday": "Zondag",
+                "thursday": "Donderdag",
+                "tuesday": "Dinsdag",
+                "wednesday": "Woensdag"
+            }
+        }
+    },
+    "services": {
+        "add_bonus_time": {
+            "description": "Voeg extra schermtijd toe aan de geselecteerde Nintendo Switch.",
+            "fields": {
+                "bonus_time": {
+                    "description": "Het aantal minuten bonustijd dat je wilt toevoegen. Maximaal 30 minuten, minimaal 5 minuten.",
+                    "name": "Bonustijd"
+                },
+                "device_id": {
+                    "description": "ID van het apparaat waaraan bonustijd moet worden toegevoegd.",
+                    "name": "Apparaat"
+                }
+            },
+            "name": "Bonustijd toevoegen"
+        },
+        "device_usage_report": {
+            "description": "Haal de gegevens over het applicatiegebruik van vandaag op voor een specifiek apparaat.",
+            "fields": {
+                "device_id": {
+                    "description": "Het ID van het apparaat waarvan je gebruiksgegevens wilt opvragen.",
+                    "name": "Apparaat"
+                }
+            },
+            "name": "Rapport over apparaatgebruik opvragen"
+        },
+        "player_usage_report": {
+            "description": "Haal de gegevens over het applicatiegebruik van vandaag op voor een specifieke speler.",
+            "fields": {
+                "device_id": {
+                    "description": "Het ID van het apparaat waarvan je gegevens over het gebruik van de speler wilt opvragen.",
+                    "name": "Apparaat"
+                },
+                "entity_id": {
+                    "description": "De spelerentiteit waarvoor het gebruik moet worden opgehaald.",
+                    "name": "Speler"
+                }
+            },
+            "name": "Rapport over spelersgebruik opvragen"
+        },
+        "update_daily_restrictions": {
+            "description": "Werkt de beperkingen bij voor een specifieke dag van de week op de geselecteerde Nintendo Switch.",
+            "fields": {
+                "bedtime_end": {
+                    "description": "Het tijdstip vanaf wanneer spelen is toegestaan. Moet tussen 05:00 en 09:00 liggen.",
+                    "name": "Einde bedtijd"
+                },
+                "bedtime_start": {
+                    "description": "Het tijdstip waarop de bedtijdbeperkingen ingaan. Moet tussen 16:00 en 23:00 liggen, of 00:00 zijn.",
+                    "name": "Begin bedtijd"
+                },
+                "day_of_week": {
+                    "description": "De dag van de week waarvoor je de beperkingen wilt bijwerken.",
+                    "name": "Dag van de week"
+                },
+                "device_id": {
+                    "description": "Het ID van het apparaat waarvan de dagelijkse beperkingen moeten worden bijgewerkt.",
+                    "name": "Apparaat"
+                },
+                "max_play_time": {
+                    "description": "De maximaal toegestane speeltijd in minuten voor deze dag (0 tot 360).",
+                    "name": "Maximale speeltijd"
+                }
+            },
+            "name": "Dagelijkse beperkingen bijwerken"
+        },
+        "update_pin_code": {
+            "description": "Werkt de pincode voor de geselecteerde Nintendo Switch bij.",
+            "fields": {
+                "device_id": {
+                    "description": "Het ID van het apparaat waarvan de pincode moet worden bijgewerkt.",
+                    "name": "Apparaat"
+                },
+                "pin": {
+                    "description": "De nieuwe pincode. Voer een pincode in van 4 tot 8 cijfers, tussen 0000 en 99999999.",
+                    "name": "PIN"
+                }
+            },
+            "name": "Pincode bijwerken"
+        }
+    }
+}

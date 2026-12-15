@@ -1,0 +1,76 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Kontua dagoeneko konfiguratuta dago"
+        },
+        "error": {
+            "cannot_connect": "Konexioak huts egin du",
+            "invalid_auth": "Autentifikazio baliogabea",
+            "unknown": "Ustekabeko errorea"
+        }
+    },
+    "exceptions": {
+        "config_entry_not_found": {
+            "message": "Ez da konfigurazio sarrera aurkitu."
+        },
+        "no_devices_found": {
+            "message": "Ez da kontu honetarako Nintendo gailurik aurkitu."
+        }
+    },
+    "selector": {
+        "day_of_week": {
+            "options": {
+                "friday": "Ostirala",
+                "monday": "Astelehena",
+                "saturday": "Larunbata",
+                "sunday": "Igandea",
+                "thursday": "Osteguna",
+                "tuesday": "Asteartea",
+                "wednesday": "Asteazkena"
+            }
+        }
+    },
+    "services": {
+        "add_bonus_time": {
+            "fields": {
+                "device_id": {
+                    "name": "Gailua"
+                }
+            }
+        },
+        "device_usage_report": {
+            "fields": {
+                "device_id": {
+                    "name": "Gailua"
+                }
+            }
+        },
+        "player_usage_report": {
+            "fields": {
+                "device_id": {
+                    "name": "Gailua"
+                },
+                "entity_id": {
+                    "name": "Jokalaria"
+                }
+            }
+        },
+        "update_daily_restrictions": {
+            "fields": {
+                "device_id": {
+                    "name": "Gailua"
+                }
+            }
+        },
+        "update_pin_code": {
+            "fields": {
+                "device_id": {
+                    "name": "Gailua"
+                },
+                "pin": {
+                    "name": "PINa"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,219 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u00da\u010det je ji\u017e nastaven",
+            "no_devices_found": "S t\u00edmto \u00fa\u010dtem Nintendo nejsou sp\u00e1rov\u00e1na \u017e\u00e1dn\u00e1 za\u0159\u00edzen\u00ed. Dal\u0161\u00ed pomoc z\u00edsk\u00e1te na str\u00e1nk\u00e1ch [podpory Nintendo]({more_info_url})."
+        },
+        "error": {
+            "cannot_connect": "Nepoda\u0159ilo se p\u0159ipojit",
+            "invalid_auth": "Neplatn\u00e9 ov\u011b\u0159en\u00ed",
+            "unknown": "Neo\u010dek\u00e1van\u00e1 chyba"
+        },
+        "step": {
+            "reauth_confirm": {
+                "data": {
+                    "api_token": "P\u0159\u00edstupov\u00fd token"
+                },
+                "data_description": {
+                    "api_token": "Odkaz zkop\u00edrovan\u00fd z webu Nintenda"
+                },
+                "description": "Chcete-li z\u00edskat p\u0159\u00edstupov\u00fd token, klepn\u011bte na [Nintendo Login]({link}) a p\u0159ihlaste se ke sv\u00e9mu \u00fa\u010dtu Nintendo. Pot\u00e9 u \u00fa\u010dtu, kter\u00fd chcete propojit, klepn\u011bte prav\u00fdm tla\u010d\u00edtkem my\u0161i na \u010derven\u00e9 tla\u010d\u00edtko **Select this person** a vyberte **Copy Link Address**."
+            },
+            "user": {
+                "data": {
+                    "api_token": "P\u0159\u00edstupov\u00fd token"
+                },
+                "data_description": {
+                    "api_token": "Odkaz zkop\u00edrovan\u00fd z webu Nintenda"
+                },
+                "description": "Chcete-li z\u00edskat p\u0159\u00edstupov\u00fd token, klepn\u011bte na [Nintendo Login]({link}) a p\u0159ihlaste se ke sv\u00e9mu \u00fa\u010dtu Nintendo. Pot\u00e9 u \u00fa\u010dtu, kter\u00fd chcete propojit, klepn\u011bte prav\u00fdm tla\u010d\u00edtkem my\u0161i na \u010derven\u00e9 tla\u010d\u00edtko **Select this person** a vyberte **Copy Link Address**."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "today_max_screentime": {
+                "name": "Maxim\u00e1ln\u00ed doba u obrazovky dnes"
+            }
+        },
+        "select": {
+            "timer_mode": {
+                "name": "Re\u017eim omezen\u00ed",
+                "state": {
+                    "daily": "Stejn\u00fd pro v\u0161echny dny",
+                    "each_day_of_the_week": "Pro ka\u017ed\u00fd den jin\u00fd"
+                }
+            }
+        },
+        "sensor": {
+            "last_sync": {
+                "name": "Naposledy synchronizov\u00e1no"
+            },
+            "player_playing_time": {
+                "name": "{nickname} - \u010das str\u00e1ven\u00fd u obrazovky"
+            },
+            "playing_time": {
+                "name": "\u010cas str\u00e1ven\u00fd u obrazovky"
+            },
+            "time_extended": {
+                "name": "Prodlou\u017een\u00fd \u010das u obrazovky"
+            },
+            "time_remaining": {
+                "name": "Zb\u00fdvaj\u00edc\u00ed \u010das u obrazovky"
+            }
+        },
+        "switch": {
+            "suspend_software": {
+                "name": "Pozastavit software"
+            }
+        },
+        "time": {
+            "bedtime_alarm": {
+                "name": "Upozorn\u011bn\u00ed na ve\u010derku"
+            },
+            "bedtime_end_time": {
+                "name": "Konec doby sp\u00e1nku"
+            }
+        }
+    },
+    "exceptions": {
+        "add_bonus_time_failed": {
+            "message": "Nintendo nep\u0159idalo bonusov\u00fd \u010das (stav: {status})."
+        },
+        "auth_expired": {
+            "message": "Platnost ov\u011b\u0159ovac\u00edho tokenu vypr\u0161ela."
+        },
+        "bedtime_alarm_out_of_range": {
+            "message": "{value} nebyla akceptov\u00e1na. Bud\u00edk p\u0159ed span\u00edm mus\u00ed b\u00fdt mezi {bedtime_alarm_min} a {bedtime_alarm_max}. Pro vypnut\u00ed nastavte hodnotu {bedtime_alarm_disable}."
+        },
+        "bedtime_end_time_out_of_range": {
+            "message": "{value} nen\u00ed p\u0159ijato. Konec doby sp\u00e1nku mus\u00ed b\u00fdt mezi {bedtime_end_time_min} a {bedtime_end_time_max}. Chcete-li funkci zak\u00e1zat, nastavte ji na {bedtime_alarm_disable}."
+        },
+        "bedtime_out_of_range": {
+            "message": "Zadan\u00fd \u010das za\u010d\u00e1tku nebo konce ve\u010derky le\u017e\u00ed mimo povolen\u00fd rozsah. Ujist\u011bte se, \u017ee \u010das za\u010d\u00e1tku ve\u010derky je v rozmez\u00ed {bedtime_alarm_min} a {bedtime_alarm_max} nebo {bedtime_alarm_disable} a \u010das konce ve\u010derky v rozmez\u00ed {bedtime_end_time_min} a {bedtime_end_time_max}."
+        },
+        "config_entry_not_found": {
+            "message": "Polo\u017eka nastaven\u00ed nebyla nalezena."
+        },
+        "extra_playing_time_active": {
+            "message": "Prodlou\u017een\u00fd hrac\u00ed \u010das je aktu\u00e1ln\u011b aktivn\u00ed. P\u0159ed aktualizac\u00ed denn\u00edch omezen\u00ed po\u010dkejte, a\u017e vypr\u0161\u00ed."
+        },
+        "invalid_auth": {
+            "message": "Neplatn\u00e9 ov\u011b\u0159en\u00ed"
+        },
+        "invalid_device": {
+            "message": "Uveden\u00e9 za\u0159\u00edzen\u00ed nen\u00ed za\u0159\u00edzen\u00edm Nintendo."
+        },
+        "invalid_entity": {
+            "message": "Vybran\u00fd senzor je neplatn\u00fd. Ujist\u011bte se, \u017ee vyb\u00edr\u00e1te senzor Nintendo Parental Controls."
+        },
+        "invalid_pin_length": {
+            "message": "PIN k\u00f3d mus\u00ed b\u00fdt 4 a\u017e 8m\u00edstn\u00e9 \u010d\u00edslo mezi 0000 a 99999999."
+        },
+        "invalid_player": {
+            "message": "Vybran\u00fd senzor nen\u00ed entitou senzoru hr\u00e1\u010de. Ujist\u011bte se, \u017ee jste vybrali senzor \u010dasu str\u00e1ven\u00e9ho na obrazovce pro konkr\u00e9tn\u00edho hr\u00e1\u010de."
+        },
+        "no_devices_found": {
+            "message": "Pro tento \u00fa\u010det nebyla nalezena \u017e\u00e1dn\u00e1 za\u0159\u00edzen\u00ed Nintendo."
+        },
+        "requires_daily_restrictions": {
+            "message": "Denn\u00ed omezen\u00ed lze nastavit jen tehdy, je-li re\u017eim omezen\u00ed pro ka\u017ed\u00fd den nastaven na jin\u00fd."
+        },
+        "update_required": {
+            "message": "Integrace rodi\u010dovsk\u00e9 kontroly Nintendo Switch vy\u017eaduje aktualizaci kv\u016fli zm\u011bn\u00e1m v API od Nintenda."
+        }
+    },
+    "selector": {
+        "day_of_week": {
+            "options": {
+                "friday": "P\u00e1tek",
+                "monday": "Pond\u011bl\u00ed",
+                "saturday": "Sobota",
+                "sunday": "Ned\u011ble",
+                "thursday": "\u010ctvrtek",
+                "tuesday": "\u00dater\u00fd",
+                "wednesday": "St\u0159eda"
+            }
+        }
+    },
+    "services": {
+        "add_bonus_time": {
+            "description": "P\u0159id\u00e1 bonusov\u00fd \u010das u obrazovky k vybran\u00e9 konzoli Nintendo Switch.",
+            "fields": {
+                "bonus_time": {
+                    "description": "Mno\u017estv\u00ed bonusov\u00e9ho \u010dasu k p\u0159id\u00e1n\u00ed v minut\u00e1ch. Maxim\u00e1ln\u00ed doba je 30 minut, minim\u00e1ln\u00ed doba je 5.",
+                    "name": "Bonusov\u00fd \u010das"
+                },
+                "device_id": {
+                    "description": "ID za\u0159\u00edzen\u00ed, ke kter\u00e9mu se m\u00e1 p\u0159idat bonusov\u00fd \u010das.",
+                    "name": "Za\u0159\u00edzen\u00ed"
+                }
+            },
+            "name": "P\u0159idat bonusov\u00fd \u010das"
+        },
+        "device_usage_report": {
+            "description": "Z\u00edskejte podrobn\u00e9 informace o dne\u0161n\u00edm vyu\u017eit\u00ed aplikac\u00ed na dan\u00e9m za\u0159\u00edzen\u00ed.",
+            "fields": {
+                "device_id": {
+                    "description": "ID za\u0159\u00edzen\u00ed, u kter\u00e9ho chcete z\u00edskat \u00fadaje o vyu\u017eit\u00ed.",
+                    "name": "Za\u0159\u00edzen\u00ed"
+                }
+            },
+            "name": "Zpr\u00e1va o vyu\u017eit\u00ed za\u0159\u00edzen\u00ed"
+        },
+        "player_usage_report": {
+            "description": "Z\u00edskejte dne\u0161n\u00ed podrobnosti o pou\u017e\u00edv\u00e1n\u00ed aplikace pro konkr\u00e9tn\u00edho hr\u00e1\u010de.",
+            "fields": {
+                "device_id": {
+                    "description": "ID za\u0159\u00edzen\u00ed, u kter\u00e9ho chcete z\u00edskat podrobnosti o pou\u017e\u00edv\u00e1n\u00ed hr\u00e1\u010dem.",
+                    "name": "Za\u0159\u00edzen\u00ed"
+                },
+                "entity_id": {
+                    "description": "Entita hr\u00e1\u010de, pro kterou se m\u00e1 zjistit vyu\u017eit\u00ed.",
+                    "name": "Hr\u00e1\u010d"
+                }
+            },
+            "name": "Zpr\u00e1va o vyu\u017eit\u00ed hr\u00e1\u010dem"
+        },
+        "update_daily_restrictions": {
+            "description": "Aktualizuje omezen\u00ed pro konkr\u00e9tn\u00ed den v t\u00fddnu na vybran\u00e9 konzoli Nintendo Switch.",
+            "fields": {
+                "bedtime_end": {
+                    "description": "\u010cas, od kter\u00e9ho je hra povolena. Mus\u00ed b\u00fdt mezi 05:00 a 09:00.",
+                    "name": "Konec ve\u010derky"
+                },
+                "bedtime_start": {
+                    "description": "\u010cas, kdy za\u010d\u00ednaj\u00ed omezen\u00ed p\u0159i ve\u010derce. Mus\u00ed b\u00fdt mezi 16:00 a 23:00 nebo 0:00.",
+                    "name": "Za\u010d\u00e1tek ve\u010derky"
+                },
+                "day_of_week": {
+                    "description": "Den v t\u00fddnu, pro kter\u00fd se maj\u00ed omezen\u00ed aktualizovat.",
+                    "name": "Den v t\u00fddnu"
+                },
+                "device_id": {
+                    "description": "ID za\u0159\u00edzen\u00ed, pro kter\u00e9 se maj\u00ed aktualizovat denn\u00ed omezen\u00ed.",
+                    "name": "Za\u0159\u00edzen\u00ed"
+                },
+                "max_play_time": {
+                    "description": "Maxim\u00e1ln\u00ed povolen\u00e1 doba hran\u00ed v minut\u00e1ch pro tento den (0 a\u017e 360).",
+                    "name": "Maxim\u00e1ln\u00ed doba hran\u00ed"
+                }
+            },
+            "name": "Aktualizovat denn\u00ed omezen\u00ed"
+        },
+        "update_pin_code": {
+            "description": "Aktualizujte PIN k\u00f3d pro vybranou konzoli Nintendo Switch.",
+            "fields": {
+                "device_id": {
+                    "description": "ID za\u0159\u00edzen\u00ed, pro kter\u00e9 se m\u00e1 aktualizovat PIN k\u00f3d.",
+                    "name": "Za\u0159\u00edzen\u00ed"
+                },
+                "pin": {
+                    "description": "Nov\u00fd PIN k\u00f3d. Zadejte 4 a\u017e 8m\u00edstn\u00fd PIN k\u00f3d mezi 0000 a 99999999.",
+                    "name": "PIN"
+                }
+            },
+            "name": "Aktualizovat PIN k\u00f3d"
+        }
+    }
+}
